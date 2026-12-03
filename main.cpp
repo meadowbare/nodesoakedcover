@@ -21,31 +21,18 @@ void fibonacci_step() {
     (void)f1;
 }
 
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 extern "C" int radiant_canyon();
-extern "C" void serene_lantern();
-extern "C" void subtle_ember();
+extern "C" void cobalt_boulder();
+extern "C" void sable_willow();
+extern "C" void prime_beacon();
+extern "C" void lucid_ripple();
 
 int main() {
     count_vowels();
     fibonacci_step();
-    divisor_count();
-    text_length();
-    serene_lantern();
-    subtle_ember();
+    cobalt_boulder();
+    sable_willow();
+    prime_beacon();
+    lucid_ripple();
     return radiant_canyon();
 }
